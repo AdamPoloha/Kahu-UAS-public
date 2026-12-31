@@ -685,3 +685,53 @@ Recovered images from `kahunet.co.nz` with original and Wayback Machine links.
 - https://web.archive.org/web/20150113051726id_/http://www.kahunet.co.nz/user/image/slideimg/52/tau25.jpg
 - https://web.archive.org/web/20130809142813id_/http://www.kahunet.co.nz/user/image/slideimg/52/tau25.jpg
 </details>
+
+# Kahunet Archived Media & Documents
+
+Recovered documents, presentations, and videos from `kahunet.co.nz`.
+
+### GCSscreen
+
+[Download / Open `GCSscreen.pdf` (Wayback Machine)](https://web.archive.org/web/20130205144805id_/http://www.kahunet.co.nz/user/file/1/GCSscreen.pdf)
+
+<details>
+  <summary>Click to expand</summary>
+
+#### Original Links
+- http://www.kahunet.co.nz/user/file/1/GCSscreen.pdf
+- http://www.kahunet.co.nz:80/user/file/1/GCSscreen.pdf
+
+#### Archived Links (Wayback Machine)
+- https://web.archive.org/web/20130205144805id_/http://www.kahunet.co.nz/user/file/1/GCSscreen.pdf
+- https://web.archive.org/web/20121222060204id_/http://www.kahunet.co.nz:80/user/file/1/GCSscreen.pdf
+</details>
+
+### scpresentation
+
+[Download / Open `scpresentation.zip` (Wayback Machine)](https://web.archive.org/web/20081014120228id_/http://www.kahunet.co.nz/scpresentation/scpresentation.zip)
+
+<details>
+  <summary>Click to expand</summary>
+
+#### Original Links
+- http://www.kahunet.co.nz/scpresentation/scpresentation.zip
+
+#### Archived Links (Wayback Machine)
+- https://web.archive.org/web/20081014120228id_/http://www.kahunet.co.nz/scpresentation/scpresentation.zip
+</details>
+
+### video1
+
+[Download / Open `video1.wmv` (Wayback Machine)](https://web.archive.org/web/20081014041055id_/http://kahunet.co.nz/images/stories/videos/video1.wmv)
+
+<details>
+  <summary>Click to expand</summary>
+
+#### Original Links
+- http://kahunet.co.nz/images/stories/videos/video1.wmv
+- http://www.kahunet.co.nz/press/video1.wmv
+
+#### Archived Links (Wayback Machine)
+- https://web.archive.org/web/20081014041055id_/http://kahunet.co.nz/images/stories/videos/video1.wmv
+- https://web.archive.org/web/20081014013553id_/http://www.kahunet.co.nz/press/video1.wmv
+</details>
